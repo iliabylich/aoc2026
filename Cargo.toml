@@ -1,0 +1,13 @@
+[package]
+name = "aoc2026"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "11"
+path = "bin/day01/part1.rs"
+[[bin]]
+name = "12"
+path = "bin/day01/part2.rs"
