@@ -18,7 +18,7 @@ fn solve(input: &str) -> u64 {
 
     let [(a, _freqa), (b, _freqb), (c, _freqc)] = &freq[..3].try_into().unwrap();
 
-    println!("{a} {b} {c}");
+    // println!("{a} {b} {c}");
 
     a * b * c
 }
