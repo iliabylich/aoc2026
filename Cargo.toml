@@ -32,3 +32,10 @@ path = "bin/day04/part1.rs"
 [[bin]]
 name = "42"
 path = "bin/day04/part2.rs"
+
+[[bin]]
+name = "51"
+path = "bin/day05/part1.rs"
+[[bin]]
+name = "52"
+path = "bin/day05/part2.rs"
