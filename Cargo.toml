@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+itertools = "0.15.0"
 
 [[bin]]
 name = "11"
@@ -60,3 +61,10 @@ path = "bin/day08/part1.rs"
 [[bin]]
 name = "82"
 path = "bin/day08/part2.rs"
+
+[[bin]]
+name = "91"
+path = "bin/day09/part1.rs"
+[[bin]]
+name = "92"
+path = "bin/day09/part2.rs"

@@ -6,3 +6,4 @@ input2.txt
 pyproject.toml
 uv.lock
 mise.toml
+*.txt
